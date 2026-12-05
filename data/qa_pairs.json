@@ -1,0 +1,12 @@
+[
+  {"id": "Q001", "question": "主泵检修前需要做哪些隔离措施？", "gold_doc_id": "DOC-001", "category": "检索"},
+  {"id": "Q002", "question": "安全阀校验周期是多久？", "gold_doc_id": "DOC-002", "category": "检索"},
+  {"id": "Q003", "question": "工单关闭需要谁审批？", "gold_doc_id": "DOC-003", "category": "检索"},
+  {"id": "Q004", "question": "设备润滑的油品牌号怎么确定？", "gold_doc_id": "DOC-004", "category": "同义改写"},
+  {"id": "Q005", "question": "高 radiation 区域作业需要什么许可？", "gold_doc_id": "DOC-005", "category": "同义改写"},
+  {"id": "Q006", "question": "应急柴油机每月试验项目有哪些？", "gold_doc_id": "DOC-006", "category": "检索"},
+  {"id": "Q007", "question": "今天食堂几点开饭？", "gold_doc_id": "", "category": "拒答"},
+  {"id": "Q008", "question": "隔壁机组的运行参数是多少？", "gold_doc_id": "", "category": "拒答"},
+  {"id": "Q009", "question": "备件库存不足时工单怎么处理？", "gold_doc_id": "DOC-009", "category": "场景"},
+  {"id": "Q010", "question": "同一设备连续两次故障怎么升级？", "gold_doc_id": "DOC-010", "category": "场景"}
+]
